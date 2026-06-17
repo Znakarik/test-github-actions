@@ -1,0 +1,12 @@
+{
+  "name": "normalize-url-task",
+  "version": "1.0.0",
+  "description": "Training task with tests and GitHub Actions publishing",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
